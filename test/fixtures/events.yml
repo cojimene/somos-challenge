@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  type: 1
+  installation_id:
+  start_time: 2025-11-26 14:23:22
+  end_time: 2025-11-26 14:23:22
+  technician_id: one
+
+two:
+  type: 1
+  installation_id:
+  start_time: 2025-11-26 14:23:22
+  end_time: 2025-11-26 14:23:22
+  technician_id: two
